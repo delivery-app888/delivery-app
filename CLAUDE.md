@@ -21,18 +21,11 @@
 | トリガー | 読むファイル | タイミング |
 |---|---|---|
 | 入力の意図判定（フロー選択） | `docs/workflow-orchestration.md` | 毎セッション |
-| 挨拶・「続きから」等の曖昧な開始 | `docs/user-todo.md`＋直近コミット | 曖昧な開始のときだけ |
+| 挨拶・「続きから」等の曖昧な開始／保存フロー | `docs/user-todo.md`＋直近コミット（提示の形は `docs/workflow-orchestration.md`「セッション基本ルール（要点）」） | 曖昧な開始のときだけ |
 | コードを触る・UI/データ/課金の設計判断 | `docs/app-spec.md`（技術スタック・構成・設計ルール・現在の状態） | 実装着手前 |
 | PWA化・IndexedDB 移行・GPS・気象API・MAP | `docs/pwa-runbook.md`（ステップ1〜6・コマンド） | 各工程の着手前 |
 | 機能の優先順位・事業計画・分析画面の再設計 | `ROADMAP.md`・`ANALYSIS_REDESIGN.md`・`ANALYSIS_PLAN.md` | 機能追加・分析を触る前 |
 | 旧 CLAUDE.md の記述の行き先 | `docs/context-diet-delivery-app-2026-09-15.md` | 記述が見つからないとき |
-
----
-
-## セッション基本ルール（要点）
-
-- **続きから提示**: 作業指示なしの開始は `docs/user-todo.md` の 🔴🟡 3〜5件＋直近コミットを200字で提示（具体指示・スラッシュコマンドはスキップ）。
-- **自動セーブ**: 「終わり」「保存」「セーブ」で my-context と本プロジェクトを add/commit/push（詳細はグローバル側）。
 
 ---
 

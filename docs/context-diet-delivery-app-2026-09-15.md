@@ -30,7 +30,7 @@
 | 14 | コンテキスト自動更新ルール（更新のタイミング・git コマンド・更新対象ファイル・更新の共通ルール） | 🟢 | **削除→ポインタ1行**＋骨格「セッション基本ルール（要点）」の自動セーブ2行 | 正本 `~/Dev/my-context/docs/save-flow.md`。発動はフック `save-flow-reminder.sh` が機械保証 |
 | 15 | thinking-style.md の抽出観点（19項目） | 🟢 | **削除→ポインタ1行** | 正本は `~/Dev/my-context/thinking-style.md`＋`thinking/*.md`。19項目の全文はグローバルの保存フロー（`save-flow.md`）がフックで注入する |
 | 16 | AIツールノウハウの記録フォーマット | 🟢 | **削除→ポインタ1行** | 正本 `~/Dev/my-context/ai-workflows.md`・各 `*-tips.md`（プロジェクト直下に symlink あり）。書式は `save-flow.md` |
-| 17 | 判断軸の自動蓄積（4ステップ＋セッション開始時の回収＋トークン肥大の防止） | 🟢 | **削除→ポインタ1行** | グローバル CLAUDE.md トリガー表「終わり／保存」行＋`docs/save-flow.md` §2。関所 `judgment-axis-lint.js` が併走 |
+| 17 | 判断軸の自動蓄積（「終わり」「保存」フローの追加ステップ／4ステップ＋セッション開始時の回収＋トークン肥大の防止） | 🟢 | **削除→ポインタ1行**（行き先＝グローバル `~/.claude/CLAUDE.md`「判断軸の自動蓄積（全プロジェクト共通）」節の該当行） | 全セッションで自動ロードされる L0 なので消失ではない。関所 `judgment-axis-lint.js` が併走 |
 | 18 | 大きな判断をするときのルール | 🟢 | **削除→ポインタ1行** | グローバル 🔴 絶対ルール4（大きな判断は thinking-style の該当シャードを読む）が担う |
 | 19 | セキュリティルール（.env・APIキー・curl/wget・外部URL・未知スクリプト） | 🟡 | **`AGENTS.md`「境界・禁止事項」へ統合**（Claude 側は削除→グローバルの一般則） | Codex はグローバル CLAUDE.md を読まないため、AGENTS.md 側には完全な形で残した |
 | 20 | ツール資産の永続化（形骸化防止） | 🟢 | **削除→ポインタ1行** | 全プロジェクト共通の一般則。正本は `~/Dev/my-context/docs/tools-registry.md` の運用と `claude-code-setup.md` Step 3.6 |
