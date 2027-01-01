@@ -1,6 +1,6 @@
 const PREFIX='delivery-log-'
-const CACHE_NAME=PREFIX+'10b4a59fa7635c9c'
-const FILES=[["assets/AnalysisView-BxXXDot5.js","assets/HistoryView-CQa-Kynl.js","assets/OrderView-CBA0gISR.js","assets/SettingsView-CfTi4bCl.js","assets/charts-C422etXP.js","assets/index-Ca8YTPZc.js","assets/index-Ckm4kqRS.css","assets/maps-BE5d-M6Z.js","assets/maps-CIGW-MKW.css","icon-192.png","icon-512.png","index.html","manifest.json"]].flat()
+const CACHE_NAME=PREFIX+'9b585bdddce7e7a3'
+const FILES=[["assets/AnalysisView-Bs5m1ShJ.js","assets/HistoryView-CuM9FUUl.js","assets/OrderView-Bfq0OZpe.js","assets/SettingsView-BJAmbmPs.js","assets/charts-B-94pLw7.js","assets/index-Ch-YmlmP.js","assets/index-Ckm4kqRS.css","assets/maps-CIGW-MKW.css","assets/maps-TJ-HZG0v.js","icon-192.png","icon-512.png","index.html","manifest.json"]].flat()
 const root=self.registration.scope
 const shell=new URL('index.html',root).href
 const assets=new Set(FILES.map(file=>new URL(file,root).href))
